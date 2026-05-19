@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+app_o.py
+app_test.py
+test_openai.py
+test_speech.py
+standardized_audio.wav

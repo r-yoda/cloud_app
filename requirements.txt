@@ -1,0 +1,11 @@
+azure-identity
+numpy
+openai
+pyodbc
+pandas
+python-dotenv
+pydub
+requests
+sqlalchemy
+streamlit
+streamlit-option-menu
